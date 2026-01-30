@@ -1,5 +1,7 @@
 # Stop Touching
 
+> Vibe coded with [OpenCode](https://opencode.ai/)
+
 A habit-breaking app that uses your webcam to detect when you touch your nose and interrupts your workflow with a black screen overlay.
 
 Built with MediaPipe for real-time hand and face landmark detection.
